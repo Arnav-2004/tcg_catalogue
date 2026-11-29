@@ -52,7 +52,7 @@
       return "<strong>Bandai Factory-Sealed Tape</strong>Genuine Japanese display (does not come shrink-wrapped). Ask for stock.";
     }
     if (cat === "blind-boxes") {
-      return "<strong>Licensed Studio Sealed</strong>100% authentic collectible with intact chase odds. Message for stock &amp; photos.";
+      return "<strong>Licensed Studio Sealed</strong>100% authentic collectible with intact chase odds. Message for stock check.";
     }
     return "<strong>Unweighed Case Pulls</strong>Pulled fresh from sealed displays. Message for stock check.";
   }
