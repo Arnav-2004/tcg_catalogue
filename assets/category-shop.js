@@ -46,15 +46,15 @@
 
   function backTrustHtml(cat) {
     if (cat === "pokemon-booster-boxes") {
-      return "<strong>Factory Shrink-Wrapped</strong>100% authentic &amp; unresealed. Message for stock check &amp; live photos.";
+      return "<strong>Factory Shrink-Wrapped</strong>100% authentic &amp; unresealed. Message for stock check.";
     }
     if (cat === "one-piece-booster-boxes") {
-      return "<strong>Bandai Factory-Sealed Tape</strong>Genuine Japanese display (does not come shrink-wrapped). Ask for stock &amp; live photos.";
+      return "<strong>Bandai Factory-Sealed Tape</strong>Genuine Japanese display (does not come shrink-wrapped). Ask for stock.";
     }
     if (cat === "blind-boxes") {
       return "<strong>Licensed Studio Sealed</strong>100% authentic collectible with intact chase odds. Message for stock &amp; photos.";
     }
-    return "<strong>Unweighed Case Pulls</strong>Pulled fresh from sealed displays. Message for stock check &amp; live photos.";
+    return "<strong>Unweighed Case Pulls</strong>Pulled fresh from sealed displays. Message for stock check.";
   }
 
   var WA_ICON =
