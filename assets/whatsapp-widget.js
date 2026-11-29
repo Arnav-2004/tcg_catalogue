@@ -1,8 +1,8 @@
 (function () {
   var PHONE = "919116351683";
-  var STORE_NAME = "TCG Vault";
+  var STORE_NAME = "TCG Cartel";
   var SUBTITLE = "Typically replies within a day";
-  var DEFAULT_MSG = "Hi! I have a question about a product on TCG Vault.";
+  var DEFAULT_MSG = "Hi! I have a question about a product on TCG Cartel.";
 
   var style = document.createElement("style");
   style.textContent =
@@ -54,7 +54,7 @@
     '<div class="wa-popup" role="dialog" aria-label="WhatsApp Chat">' +
     '<div class="wa-header">' +
     '<div class="wa-header-left">' +
-    '<div class="wa-avatar">TV<span class="wa-online-dot"></span></div>' +
+    '<div class="wa-avatar">TC<span class="wa-online-dot"></span></div>' +
     '<div><div class="wa-title">' + STORE_NAME + '</div><div class="wa-sub">' + SUBTITLE + '</div></div>' +
     "</div>" +
     '<button type="button" class="wa-close" aria-label="Close chat">&times;</button>' +

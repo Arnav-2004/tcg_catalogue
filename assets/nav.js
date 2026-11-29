@@ -149,13 +149,40 @@
     });
   }
 
+  function initCardFlips() {
+    document.addEventListener("click", function (e) {
+      if (e.target.closest(".tcg-inquire-btn")) return;
+
+      var card = e.target.closest(".tcg-card-flip");
+      if (!card) return;
+
+      var productUrl = card.getAttribute("data-product-url");
+      if (productUrl && productUrl !== "#") {
+        window.location.href = productUrl;
+      }
+    });
+
+    document.addEventListener("keydown", function (e) {
+      if (e.key !== "Enter") return;
+      var active = document.activeElement;
+      if (active && active.classList && active.classList.contains("tcg-card-flip")) {
+        var productUrl = active.getAttribute("data-product-url");
+        if (productUrl && productUrl !== "#") {
+          window.location.href = productUrl;
+        }
+      }
+    });
+  }
+
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", function () {
       initDropdowns();
       initMobileNav();
+      initCardFlips();
     });
   } else {
     initDropdowns();
     initMobileNav();
+    initCardFlips();
   }
 })();

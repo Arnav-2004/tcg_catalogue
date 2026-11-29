@@ -7,14 +7,14 @@
       rel="preconnect"
       crossorigin="anonymous"
     />
-    <title>Shipping &amp; Returns - TCG Vault</title>
+    <title>Shipping &amp; Returns - TCG Cartel</title>
     <meta
-      content="Fast insured pan-India shipping from Bengaluru, collector-grade protective packaging, and transparent return policies at TCG Vault."
+      content="Fast insured pan-India shipping from Bengaluru, collector-grade protective packaging, and transparent return policies at TCG Cartel."
       name="description"
     />
-    <meta content="Shipping &amp; Returns - TCG Vault" property="og:title" />
+    <meta content="Shipping &amp; Returns - TCG Cartel" property="og:title" />
     <meta
-      content="Fast insured pan-India shipping from Bengaluru, collector-grade protective packaging, and transparent return policies at TCG Vault."
+      content="Fast insured pan-India shipping from Bengaluru, collector-grade protective packaging, and transparent return policies at TCG Cartel."
       property="og:description"
     />
     <meta property="og:type" content="website" />
@@ -24,6 +24,7 @@
       rel="stylesheet"
       type="text/css"
     />
+    <link href="/assets/nav.css" rel="stylesheet" type="text/css" />
     <link href="https://fonts.googleapis.com" rel="preconnect" />
     <link
       href="https://fonts.gstatic.com"
@@ -124,64 +125,105 @@
       class="navbar w-nav"
     >
       <div class="container w-container">
-        <div class="navbar-wrapper" style="margin-top: 20px">
+        <div class="navbar-wrapper">
           <div class="w-layout-grid navbar-grid">
             <a href="/" class="brand w-nav-brand"
-              ><img
-                src="https://cdn.prod.website-files.com/635a2081f3c8a43fc947b53b/635a463860cca87475708237_thestore.svg"
-                loading="lazy"
-                alt="TCG Vault"
-                class="logo"
-            /></a>
+              ><span class="brand-notch-lip" aria-hidden="true"></span><img src="/assets/logo.png" alt="TCG Cartel" class="brand-logo" /></a
+            >
             <nav
               role="navigation"
               id="w-node-_8f49252d-1917-22a7-94dd-862d841ccc1a-841ccc09"
               class="nav-menu w-nav-menu"
             >
-              <a href="/" class="nav-link w-nav-link">Home</a
-              ><a href="/info/authenticity" class="nav-link w-nav-link">About</a
-              ><a href="/#shop-by-category" class="nav-link w-nav-link">Shop</a
-              ><a href="/contact" class="nav-link w-nav-link">Contact</a>
-              <div
-                data-hover="true"
-                data-delay="10"
-                data-w-id="932bb510-38a4-701f-4220-76cfd8e4b76f"
-                class="w-dropdown"
-              >
-                <div class="nav-link w-dropdown-toggle">
-                  <div class="w-icon-dropdown-toggle"></div>
-                  <div>Catalogue</div>
-                </div>
-                <nav class="dropdown-list w-dropdown-list">
-                  <div
-                    class="w-layout-grid dropdown-grid"
-                    style="grid-template-columns: 1fr"
+              <div class="nav-group-left">
+                <a href="/" class="nav-link w-nav-link"
+                  ><svg
+                    class="nav-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
                   >
-                    <div class="dropdown-item">
-                      <a
-                        href="/category/pokemon-booster-boxes.html"
-                        class="dropdown-link w-dropdown-link"
-                        >Pokémon Booster Boxes</a
-                      ><a
-                        href="/category/pokemon-loose-packs.html"
-                        class="dropdown-link w-dropdown-link"
-                        >Pokémon Loose Packs</a
-                      ><a
-                        href="/category/one-piece-booster-boxes.html"
-                        class="dropdown-link w-dropdown-link"
-                        >One Piece Booster Boxes</a
-                      ><a
-                        href="/category/one-piece-loose-packs.html"
-                        class="dropdown-link w-dropdown-link"
-                        >One Piece Loose Packs</a
-                      ><a
-                        href="/category/blind-boxes.html"
-                        class="dropdown-link w-dropdown-link"
-                        >Blind Boxes</a
-                      >
-                    </div>
+                    <path d="M3 9.5L12 3l9 6.5V20a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1V9.5z" />
+                  </svg>Home</a
+                ><a href="/about" class="nav-link w-nav-link"
+                  ><svg
+                    class="nav-icon"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    aria-hidden="true"
+                  >
+                    <circle cx="12" cy="8" r="4" />
+                    <path d="M5 20a7 7 0 0 1 14 0" />
+                  </svg>About</a
+                >
+              </div>
+              <div class="nav-group-right">
+                <div
+                  data-hover="true"
+                  data-delay="10"
+                  data-w-id="932bb510-38a4-701f-4220-76cfd8e4b76f"
+                  class="w-dropdown"
+                >
+                  <div class="nav-link w-dropdown-toggle">
+                    <div class="w-icon-dropdown-toggle"></div>
+                    <svg
+                      class="nav-icon"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M6 7h12l1 13H5L6 7z" />
+                      <path d="M9 7V5a3 3 0 0 1 6 0v2" />
+                    </svg>
+                    <div>Shop</div>
                   </div>
-                </nav>
+                  <nav class="dropdown-list w-dropdown-list">
+                    <div
+                      class="w-layout-grid dropdown-grid"
+                      style="grid-template-columns: 1fr"
+                    >
+                      <div class="dropdown-item">
+                        <a
+                          href="/category/pokemon-booster-boxes.html"
+                          class="dropdown-link w-dropdown-link"
+                          >Pokémon Booster Boxes</a
+                        ><a
+                          href="/category/pokemon-loose-packs.html"
+                          class="dropdown-link w-dropdown-link"
+                          >Pokémon Loose Packs</a
+                        ><a
+                          href="/category/one-piece-booster-boxes.html"
+                          class="dropdown-link w-dropdown-link"
+                          >One Piece Booster Boxes</a
+                        ><a
+                          href="/category/one-piece-loose-packs.html"
+                          class="dropdown-link w-dropdown-link"
+                          >One Piece Loose Packs</a
+                        ><a
+                          href="/category/blind-boxes.html"
+                          class="dropdown-link w-dropdown-link"
+                          >Blind Boxes</a
+                        >
+                      </div>
+                    </div>
+                  </nav>
+                </div>
+                <div class="nav-divider" aria-hidden="true"></div>
+                <a href="/contact" class="nav-link w-nav-link nav-contact-cta"
+                  >Contact</a
+                >
               </div>
             </nav>
             <div
@@ -215,15 +257,21 @@
               available on request).<br />
               <strong>Metro Cities:</strong> 2–4 business days.<br />
               <strong>Rest of India:</strong> 4–6 business days via BlueDart,
-              Delhivery Air, or DTDC.
+              Delhivery Air, or DTDC.<br />
+              <strong>Import / Out-of-Stock Items:</strong> Timelines above
+              apply based on stock availability; otherwise, maximum turnaround
+              time is up to 3 weeks as items have to be imported.
             </p>
           </div>
           <div class="tcg-info-card">
             <h3>Collector-Grade Packaging</h3>
             <p>
               Booster boxes are wrapped in multi-layer bubble cushioning inside
-              rigid corrugated cartons to prevent corner dings and crushed
-              shrink wrap. Loose packs ship in rigid sleeves/cardboard mailers.
+              rigid corrugated cartons to prevent corner dings and protect
+              factory seals and shrink wrap (note: only Pokémon booster boxes
+              come shrink-wrapped; One Piece booster boxes ship with original
+              factory-sealed tape). Loose packs ship in rigid sleeves/cardboard
+              mailers.
             </p>
           </div>
         </div>
@@ -233,9 +281,11 @@
           <ul>
             <li>
               <strong>Sealed Products:</strong> Due to the collectible nature of
-              trading cards and blind boxes, returns are only accepted if the
-              factory seal/shrink wrap is completely intact and unopened within
-              48 hours of delivery.
+              trading cards and blind boxes, returns are only accepted within 48
+              hours of delivery if the product is completely unopened with its
+              factory seal intact (shrink wrap on Pokémon booster boxes;
+              factory-sealed tape on One Piece booster boxes, which do not come
+              shrink-wrapped).
             </li>
             <li>
               <strong>Transit Damage or Missing Items:</strong> To claim a
@@ -335,21 +385,24 @@
               id="w-node-dbf6e4a4-c4a4-1b0a-2722-194670dc8463-70dc843a"
               class="footer-about"
             >
+              <a href="/" class="footer-brand"><img src="/assets/logo.png" alt="TCG Cartel" class="footer-logo" /></a>
               <p class="footer-address">
-                TCG Vault Collectibles <br />800, 23rd A Cross Road, 7th Sector,
+                23rd A Cross Road, 7th Sector,
                 HSR Layout, Bengaluru, Karnataka - 560102
               </p>
-              <p class="footer-email">support@tcgvault.shop</p>
+              <p class="footer-email">support@tcgcartel.shop</p>
               <p class="footer-call">+91 9116351683</p>
             </div>
           </div>
           <p class="footer-copyright">
-            &copy; 2026 TCG Vault. All rights reserved.
+            &copy; 2026 TCG Cartel. All rights reserved.
           </p>
         </div>
       </div>
     </div>
     <script src="/assets/nav.js"></script>
+    <script src="/assets/catalog.js"></script>
+    <script src="/assets/cart.js"></script>
     <script src="/assets/whatsapp-widget.js"></script>
   </body>
 </html>
