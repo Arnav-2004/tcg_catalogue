@@ -1,0 +1,58 @@
+[
+  {
+    "code": "Popmart",
+    "product": "Monsters X One Piece [1]",
+    "version": "Single Box",
+    "price": 1800,
+    "image": "popmart-monsters-one-piece-single.png"
+  },
+  {
+    "code": "Popmart",
+    "product": "Monsters X One Piece [12]",
+    "version": "Box Set",
+    "price": 19440,
+    "image": "popmart-monsters-one-piece-set.png"
+  },
+  {
+    "code": "Gong",
+    "product": "Naruto Akatsuki [1]",
+    "version": "Single Box",
+    "price": 2280,
+    "image": "gong-naruto-akatsuki-single.png"
+  },
+  {
+    "code": "Gong",
+    "product": "Naruto Akatsuki [10]",
+    "version": "Box Set",
+    "price": 21240,
+    "image": "gong-naruto-akatsuki-set.png"
+  },
+  {
+    "code": "Mighty Jaxx",
+    "product": "One Piece Wano Arc Edition",
+    "version": "Single Box",
+    "price": 1320,
+    "image": "mighty-jaxx-one-piece-wano.png"
+  },
+  {
+    "code": "Mighty Jaxx",
+    "product": "One Piece Marines Edition",
+    "version": "Single Box",
+    "price": 1320,
+    "image": "mighty-jaxx-one-piece-marines.png"
+  },
+  {
+    "code": "Mighty Jaxx",
+    "product": "One Piece Series Two",
+    "version": "Single Box",
+    "price": 1320,
+    "image": "mighty-jaxx-one-piece-series-2.png"
+  },
+  {
+    "code": "Mighty Jaxx",
+    "product": "One Piece Series Four",
+    "version": "Single Box",
+    "price": 1320,
+    "image": "mighty-jaxx-one-piece-series-4.png"
+  }
+]

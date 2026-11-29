@@ -1,0 +1,23 @@
+[
+  {
+    "code": "OP-13",
+    "product": "One Piece OP-13 Booster Pack",
+    "version": "Japanese",
+    "price": 390,
+    "image": "op-13-booster-pack.png"
+  },
+  {
+    "code": "OP-16",
+    "product": "One Piece OP-16 Booster Pack",
+    "version": "Japanese",
+    "price": 330,
+    "image": "op-16-booster-pack.png"
+  },
+  {
+    "code": "OP-17",
+    "product": "One Piece OP-17 Booster Pack",
+    "version": "Japanese",
+    "price": 360,
+    "image": "op-17-booster-pack.png"
+  }
+]

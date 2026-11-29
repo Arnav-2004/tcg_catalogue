@@ -1,0 +1,423 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link
+      href="https://assets-global.website-files.com"
+      rel="preconnect"
+      crossorigin="anonymous"
+    />
+    <title>Restock Alerts - TCG Vault</title>
+    <meta
+      content="Get instant WhatsApp restock notifications for new Pokémon 30th Anniversary, One Piece TCG sets, and Pop Mart blind box drops."
+      name="description"
+    />
+    <meta content="Restock Alerts - TCG Vault" property="og:title" />
+    <meta
+      content="Get instant WhatsApp restock notifications for new Pokémon 30th Anniversary, One Piece TCG sets, and Pop Mart blind box drops."
+      property="og:description"
+    />
+    <meta property="og:type" content="website" />
+    <meta content="width=device-width, initial-scale=1" name="viewport" />
+    <link
+      href="https://assets-global.website-files.com/635a2081f3c8a43fc947b53b/css/thestore-flowsark.webflow.4f2555e9e.css"
+      rel="stylesheet"
+      type="text/css"
+    />
+    <link href="https://fonts.googleapis.com" rel="preconnect" />
+    <link
+      href="https://fonts.gstatic.com"
+      rel="preconnect"
+      crossorigin="anonymous"
+    />
+    <link
+      href="https://cdn.prod.website-files.com/635a2081f3c8a43fc947b53b/636a1b6dfb2692907938f9f4_favicon.png"
+      rel="shortcut icon"
+      type="image/x-icon"
+    />
+    <link
+      href="https://cdn.prod.website-files.com/635a2081f3c8a43fc947b53b/636a1b64715eea57c048b9c9_webclip.png"
+      rel="apple-touch-icon"
+    />
+    <style>
+      .tcg-page-hero {
+        padding: 48px 0 32px;
+        border-bottom: 1px solid #e5e7eb;
+        margin-bottom: 40px;
+      }
+      .tcg-eyebrow {
+        display: inline-block;
+        font-size: 12px;
+        font-weight: 700;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+        color: #b45309;
+        background: #fffbeb;
+        border: 1px solid #fde68a;
+        padding: 6px 12px;
+        border-radius: 999px;
+        margin-bottom: 16px;
+      }
+      .tcg-lead {
+        font-size: 17px;
+        line-height: 1.65;
+        color: #475569;
+        max-width: 720px;
+        margin-top: 12px;
+      }
+      .tcg-alert-card {
+        background: #f8fafc;
+        border: 1px solid #e2e8f0;
+        border-radius: 16px;
+        padding: 32px;
+        max-width: 680px;
+        margin-bottom: 48px;
+      }
+      .tcg-alert-card h3 {
+        margin-top: 0;
+        margin-bottom: 8px;
+      }
+      .tcg-alert-card p {
+        color: #475569;
+        margin-bottom: 20px;
+      }
+      .tcg-chip-group {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-bottom: 20px;
+      }
+      .tcg-chip {
+        border: 1px solid #cbd5e1;
+        background: #ffffff;
+        color: #1e293b;
+        border-radius: 999px;
+        padding: 8px 16px;
+        font-size: 14px;
+        font-weight: 600;
+        cursor: pointer;
+        transition: all 0.15s ease;
+      }
+      .tcg-chip.is-active {
+        background: #14171f;
+        color: #ffffff;
+        border-color: #14171f;
+      }
+      .tcg-input {
+        width: 100%;
+        padding: 12px 14px;
+        border: 1px solid #cbd5e1;
+        border-radius: 10px;
+        font-size: 15px;
+        margin-bottom: 16px;
+        box-sizing: border-box;
+      }
+      .tcg-drops-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 20px;
+        margin-bottom: 64px;
+      }
+      .tcg-drop-box {
+        border: 1px solid #e2e8f0;
+        border-radius: 14px;
+        padding: 22px;
+        background: #ffffff;
+      }
+      .tcg-drop-box h4 {
+        margin-top: 0;
+        margin-bottom: 8px;
+      }
+      .tcg-drop-box p {
+        color: #475569;
+        font-size: 14px;
+        line-height: 1.6;
+        margin: 0;
+      }
+      @media (max-width: 767px) {
+        .tcg-drops-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div
+      data-animation="default"
+      data-collapse="medium"
+      data-duration="400"
+      data-easing="ease"
+      data-easing2="ease"
+      role="banner"
+      class="navbar w-nav"
+    >
+      <div class="container w-container">
+        <div class="navbar-wrapper" style="margin-top: 20px">
+          <div class="w-layout-grid navbar-grid">
+            <a href="/" class="brand w-nav-brand"
+              ><img
+                src="https://cdn.prod.website-files.com/635a2081f3c8a43fc947b53b/635a463860cca87475708237_thestore.svg"
+                loading="lazy"
+                alt="TCG Vault"
+                class="logo"
+            /></a>
+            <nav
+              role="navigation"
+              id="w-node-_8f49252d-1917-22a7-94dd-862d841ccc1a-841ccc09"
+              class="nav-menu w-nav-menu"
+            >
+              <a href="/" class="nav-link w-nav-link">Home</a
+              ><a href="/info/authenticity" class="nav-link w-nav-link">About</a
+              ><a href="/#shop-by-category" class="nav-link w-nav-link">Shop</a
+              ><a href="/contact" class="nav-link w-nav-link">Contact</a>
+              <div
+                data-hover="true"
+                data-delay="10"
+                data-w-id="932bb510-38a4-701f-4220-76cfd8e4b76f"
+                class="w-dropdown"
+              >
+                <div class="nav-link w-dropdown-toggle">
+                  <div class="w-icon-dropdown-toggle"></div>
+                  <div>Catalogue</div>
+                </div>
+                <nav class="dropdown-list w-dropdown-list">
+                  <div
+                    class="w-layout-grid dropdown-grid"
+                    style="grid-template-columns: 1fr"
+                  >
+                    <div class="dropdown-item">
+                      <a
+                        href="/category/pokemon-booster-boxes.html"
+                        class="dropdown-link w-dropdown-link"
+                        >Pokémon Booster Boxes</a
+                      ><a
+                        href="/category/pokemon-loose-packs.html"
+                        class="dropdown-link w-dropdown-link"
+                        >Pokémon Loose Packs</a
+                      ><a
+                        href="/category/one-piece-booster-boxes.html"
+                        class="dropdown-link w-dropdown-link"
+                        >One Piece Booster Boxes</a
+                      ><a
+                        href="/category/one-piece-loose-packs.html"
+                        class="dropdown-link w-dropdown-link"
+                        >One Piece Loose Packs</a
+                      ><a
+                        href="/category/blind-boxes.html"
+                        class="dropdown-link w-dropdown-link"
+                        >Blind Boxes</a
+                      >
+                    </div>
+                  </div>
+                </nav>
+              </div>
+            </nav>
+            <div
+              id="w-node-_8f49252d-1917-22a7-94dd-862d841ccc55-841ccc09"
+              class="menu-button w-nav-button"
+            >
+              <div class="w-icon-nav-menu"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="section">
+      <div class="container w-container">
+        <div class="tcg-page-hero">
+          <div class="tcg-eyebrow">Priority Drop Notifications</div>
+          <h1>Restock Alerts</h1>
+          <p class="tcg-lead">
+            High-demand Japanese Pokémon boxes, One Piece TCG displays, and
+            limited blind boxes sell out quickly. Join our WhatsApp restock
+            ping list to get notified the moment shipments land.
+          </p>
+        </div>
+
+        <div class="tcg-alert-card">
+          <h3>Request a Restock Ping</h3>
+          <p>
+            Select the categories you want alerts for and optionally name a
+            specific set or blind box:
+          </p>
+          <div class="tcg-chip-group" id="restock-chips">
+            <button type="button" class="tcg-chip is-active">
+              Pokémon Booster Boxes
+            </button>
+            <button type="button" class="tcg-chip">One Piece TCG</button>
+            <button type="button" class="tcg-chip">Pokémon Loose Packs</button>
+            <button type="button" class="tcg-chip">Blind Boxes</button>
+          </div>
+          <input
+            type="text"
+            id="restock-set-input"
+            class="tcg-input"
+            placeholder="Specific set or item (e.g. Pokémon 30th Anniversary, OP-17, Pop Mart)"
+          />
+          <button
+            type="button"
+            id="restock-submit-btn"
+            class="button w-button"
+          >
+            Notify Me via WhatsApp &rarr;
+          </button>
+        </div>
+
+        <div class="tcg-drops-grid">
+          <div class="tcg-drop-box">
+            <h4>Pokémon Releases</h4>
+            <p>
+              Weekly Japanese &amp; Chinese restocks including Mega Brave, Mega
+              Dream, Ninja Spinner, and 30th Anniversary allocations.
+            </p>
+          </div>
+          <div class="tcg-drop-box">
+            <h4>One Piece TCG</h4>
+            <p>
+              Fresh OP-01 through OP-17, Extra Booster (EB), and PRB The Best
+              displays plus single Japanese booster packs.
+            </p>
+          </div>
+          <div class="tcg-drop-box">
+            <h4>Designer Blind Boxes</h4>
+            <p>
+              Restocks for Pop Mart Monsters × One Piece, Naruto Akatsuki, and
+              Mighty Jaxx One Piece series singles and full cases.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer" style="padding-bottom: 20px">
+      <div class="container w-container">
+        <div class="footer-wrapper">
+          <div class="w-layout-grid footer-grid">
+            <div
+              id="w-node-dbf6e4a4-c4a4-1b0a-2722-194670dc843e-70dc843a"
+              class="footer-menu"
+            >
+              <h6>Shop</h6>
+              <a href="/" class="footer-menu-link">Home</a
+              ><a
+                href="/category/pokemon-booster-boxes.html"
+                class="footer-menu-link"
+                >Pokémon Booster Boxes</a
+              ><a
+                href="/category/pokemon-loose-packs.html"
+                class="footer-menu-link"
+                >Pokémon Loose Packs</a
+              ><a
+                href="/category/one-piece-booster-boxes.html"
+                class="footer-menu-link"
+                >One Piece Booster Boxes</a
+              ><a
+                href="/category/one-piece-loose-packs.html"
+                class="footer-menu-link"
+                >One Piece Loose Packs</a
+              ><a href="/category/blind-boxes.html" class="footer-menu-link"
+                >Blind Boxes</a
+              >
+            </div>
+            <div
+              id="w-node-dbf6e4a4-c4a4-1b0a-2722-194670dc844f-70dc843a"
+              class="footer-menu"
+            >
+              <h6>Info</h6>
+              <a href="/info/authenticity" class="footer-menu-link"
+                >Authenticity Guarantee</a
+              ><a href="/info/shipping" class="footer-menu-link"
+                >Shipping &amp; Returns</a
+              ><a
+                href="/info/restocks"
+                aria-current="page"
+                class="footer-menu-link w--current"
+                >Restock Alerts</a
+              ><a href="/faqs" class="footer-menu-link">FAQs</a
+              ><a href="/contact" class="footer-menu-link">Contact</a>
+            </div>
+            <div
+              id="w-node-dbf6e4a4-c4a4-1b0a-2722-194670dc8458-70dc843a"
+              class="footer-menu"
+            >
+              <h6>Social</h6>
+              <a
+                href="https://discord.com/"
+                target="_blank"
+                class="footer-menu-link"
+                >Discord</a
+              ><a
+                href="https://www.instagram.com/"
+                target="_blank"
+                class="footer-menu-link"
+                >Instagram</a
+              ><a
+                href="https://www.tiktok.com/"
+                target="_blank"
+                class="footer-menu-link"
+                >TikTok</a
+              ><a
+                href="https://www.youtube.com/"
+                target="_blank"
+                class="footer-menu-link"
+                >YouTube</a
+              >
+            </div>
+            <div
+              id="w-node-dbf6e4a4-c4a4-1b0a-2722-194670dc8463-70dc843a"
+              class="footer-about"
+            >
+              <p class="footer-address">
+                TCG Vault Collectibles <br />800, 23rd A Cross Road, 7th Sector,
+                HSR Layout, Bengaluru, Karnataka - 560102
+              </p>
+              <p class="footer-email">support@tcgvault.shop</p>
+              <p class="footer-call">+91 9116351683</p>
+            </div>
+          </div>
+          <p class="footer-copyright">
+            &copy; 2026 TCG Vault. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </div>
+    <script>
+      (function () {
+        var chips = document.querySelectorAll("#restock-chips .tcg-chip");
+        chips.forEach(function (chip) {
+          chip.addEventListener("click", function () {
+            chip.classList.toggle("is-active");
+          });
+        });
+        var btn = document.getElementById("restock-submit-btn");
+        if (btn) {
+          btn.addEventListener("click", function () {
+            var selected = [];
+            chips.forEach(function (chip) {
+              if (chip.classList.contains("is-active")) {
+                selected.push(chip.textContent.trim());
+              }
+            });
+            var custom = document
+              .getElementById("restock-set-input")
+              .value.trim();
+            var parts = ["Hi TCG Vault! Please add me to Restock Alerts."];
+            if (selected.length) {
+              parts.push("Categories: " + selected.join(", ") + ".");
+            }
+            if (custom) {
+              parts.push("Looking for: " + custom + ".");
+            }
+            var url =
+              "https://wa.me/919116351683?text=" +
+              encodeURIComponent(parts.join(" "));
+            window.open(url, "_blank", "noopener");
+          });
+        }
+      })();
+    </script>
+    <script src="/assets/nav.js"></script>
+    <script src="/assets/whatsapp-widget.js"></script>
+  </body>
+</html>
